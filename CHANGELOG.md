@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1.1 — 2026-12-28
+
+- 🔊 Sonidos nuevos para «¡Mentira!» (un gong) y para perder (una melodía corta).
+- 📄 `NOTICE.md` recoge el origen, el autor y la licencia de los ocho efectos de sonido.
+
 ## 3.1.0 — 2026-10-17
 
 - 🎲 **Diez Mil / Farkle** (nuevo): seis dados a la vista, aparta lo que puntúa y decide entre seguir o plantarte. Dados calientes, escalera y tres parejas, meta de puntos configurable (10 000 por defecto), entrada opcional al tablero (500) y última vuelta cuando alguien llega a la meta.
